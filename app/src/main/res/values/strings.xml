@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Social Block</string>
+    <string name="accessibility_service_description">Social Block needs this to detect when a limited app is opened and enforce your daily time limits.</string>
+</resources>
